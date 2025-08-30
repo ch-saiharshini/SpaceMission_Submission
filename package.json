@@ -1,0 +1,21 @@
+{
+  "name": "spacemission_submission",
+  "version": "1.0.0",
+  "main": "system_test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node system_test.js",
+    "dev": "node system_test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "node": "^24.7.0"
+  }
+}
